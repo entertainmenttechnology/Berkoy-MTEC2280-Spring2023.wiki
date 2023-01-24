@@ -13,7 +13,7 @@ Professor: Allison Berkoy
 Mondays + Wednesdays, 12-1:40PM   
 HYBRID: Online + Voorhees-V-225     
 Course site: https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023                  
-Slack:  https://mtec2280-spring2023-slack.com     
+Slack:  https://mtec2280-spring2023.slack.com     
 Email: aberkoy@citytech.cuny.edu    
 Office hours: Mondays and Wednesdays 3-4 PM, and by appointment          
 _[Sign up for office hours time slots through Calendly](https://calendly.com/aberkoy)_         
