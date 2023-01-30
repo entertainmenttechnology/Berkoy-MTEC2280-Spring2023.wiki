@@ -17,7 +17,8 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
 _Find details on Slack for accessing our Zoom meetings._     
   
 ## Assignments:      
-[Week 1 (1.25)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-1-(1.25))    
+[Week 1 (1.25)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-1-(1.25)) 
+[Week 2 (1.30)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-2-(1.30))    
   
 ## Student Repos:  
 _coming soon!_ 
