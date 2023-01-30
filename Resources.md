@@ -1,3 +1,7 @@
+### City Tech Resources    
+[Getting connected with City Tech wifi](http://it.citytech.cuny.edu/student-wifi.aspx)
+  
+
 ### Processing Resources 
   
 [Processing website](http://processing.org)    
