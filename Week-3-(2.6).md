@@ -25,8 +25,7 @@ To particularly consider: how might the strategic use of conditional statements 
 
 Hint: See p.42 in Learning Processing for description of keyPressed() and mousePressed() event functions. _Note that event functions differ from system variables of the same name._    
   
-
-**Send final sketch as a DM before the beginning of class on Wednesday 2/15 + have it ready to show in class.**  
+Save the completed sketch as "SS2_[Title]" (for example, "SS2_FunnyBone"). This creates a .pde file within a folder of the same name. Make sure that these names match exactly. Compress the _folder_ into a .zip file. Send the .zip to me as a DM on Slack **before the beginning of class Wednesday 2/15** and also have the sketch ready to show for that class. 
 
   
 ## What We Looked at
