@@ -29,4 +29,4 @@ Save the completed sketch as "SS2_[Title]" (for example, "SS2_FunnyBone"). This 
 
   
 ## What We Looked at
- (coming soon)   
+[Short doc](https://vimeo.com/98960229) on computer art pioneer [Lillian Schwartz](http://lillian.com/)    
