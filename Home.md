@@ -24,7 +24,36 @@ _Find details on Slack for accessing our Zoom meetings._
 [Week 5 (2.21)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-5-(2.21)) 
   
 ## Student Repos:  
-_coming soon!_ 
+Harry   
+[Eddie](https://github.com/egonzalez99/MTEC2280_SP2023)   
+[Kevin](https://github.com/Kevinromo16/InsAndOuts_KevinR)   
+[Ricky](https://github.com/RickyEHernandez716/InsAndOuts_RicardoH)   
+
+[Angel](https://github.com/angelpadilla984/AngelPadillaInsAndOuts)     
+Nicholas   
+[Justice](https://github.com/JUSTICE856/InsAndOuts_JusticeNdukwu)     
+[Kyle](https://github.com/DrAgoN009911/InsAndOuts_Kyle)   
+
+Sam   
+[Bryan](https://github.com/bestevezz/InsAndOuts_BryanSPR23)   
+[Hugo](https://github.com/HSanchez1018/InsAndOuts_Hugo)   
+Pete    
+
+[Thomas](https://github.com/soulstee/InAndOuts_Thomas)   
+[Arturo](https://github.com/Arturo101/InsAndOuts_Arturo)   
+[Cynthia](https://github.com/cynthiagamene/InsAndOuts_AlimataCynthiaGamene)      
+SuHuan   
+
+   
+ 
+  
+  
+ 
+
+ 
+
+
+ 
 
 
     
