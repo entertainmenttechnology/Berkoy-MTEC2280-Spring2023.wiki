@@ -15,7 +15,7 @@ Building upon your chosen theme, create a responsive drawing in Processing invol
 **The drawing must include the following:** 
 * At least one conditional statement 
 * At least two for loops that create a pattern of some kind
-* At least one rollover response (hint: see pages 75-83 in Learning Processing)    
+* At least one rollover response (hint: see sections 5-4 and 5-5 in Learning Processing)    
 * A developed concept and techniques moving beyond the in-class demos   
 * Include as a comment at the top of your sketch: your name, title, any instructions for the user  
 
