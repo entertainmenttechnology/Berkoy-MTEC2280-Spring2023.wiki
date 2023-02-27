@@ -27,7 +27,7 @@ _Find details on Slack for accessing our Zoom meetings._
 
   
 ## Student Repos:  
-Harry   
+[Harry](https://github.com/Harrisonlukehumphrey/Harry-s_2280)      
 [Eddie](https://github.com/egonzalez99/MTEC2280_SP2023)   
 [Kevin](https://github.com/Kevinromo16/InsAndOuts_KevinR)   
 [Ricky](https://github.com/RickyEHernandez716/InsAndOuts_RicardoH)   
