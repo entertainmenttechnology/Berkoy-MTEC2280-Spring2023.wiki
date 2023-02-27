@@ -37,7 +37,7 @@ Harry
 [Justice](https://github.com/JUSTICE856/InsAndOuts_JusticeNdukwu)     
 [Kyle](https://github.com/DrAgoN009911/InsAndOuts_Kyle)   
 
-Sam   
+[Sam](https://github.com/SCMcoding/MTEC-2280-Spring-Term-Assignments)     
 [Bryan](https://github.com/bestevezz/InsAndOuts_BryanSPR23)   
 [Hugo](https://github.com/HSanchez1018/InsAndOuts_Hugo)   
 Pete    
@@ -45,7 +45,7 @@ Pete
 [Thomas](https://github.com/soulstee/InAndOuts_Thomas)   
 [Arturo](https://github.com/Arturo101/InsAndOuts_Arturo)   
 [Cynthia](https://github.com/cynthiagamene/InsAndOuts_AlimataCynthiaGamene)      
-SuHuan   
+[SuHuan](https://github.com/Sounooo/InsAndOut_SuHuan)   
 
    
  
