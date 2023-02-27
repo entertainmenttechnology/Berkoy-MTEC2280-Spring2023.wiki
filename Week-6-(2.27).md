@@ -30,5 +30,8 @@ Building upon your chosen theme, create a responsive sketch in Processing includ
 
 ### What We Looked at  
 [Short video feature from Wired](https://www.wired.com/video/watch/obsessed-how-this-guy-uses-machine-learning-to-create-installations) about [Refik Anadol](https://refikanadol.com/) 
+
+  
+You can see Anondol's work [in person at MoMA](https://www.moma.org/calendar/exhibitions/5535) through April 15-- free with CUNY ID (and get some extra credit if you write up a short review).  
   
   
