@@ -33,7 +33,7 @@ Harry
 [Ricky](https://github.com/RickyEHernandez716/InsAndOuts_RicardoH)   
 
 [Angel](https://github.com/angelpadilla984/AngelPadillaInsAndOuts)     
-Nicholas(https://github.com/nicholasramdin/JudgementOfTheGods)   
+[Nicholas](https://github.com/nicholasramdin/JudgementOfTheGods)   
 [Justice](https://github.com/JUSTICE856/InsAndOuts_JusticeNdukwu)     
 [Kyle](https://github.com/DrAgoN009911/InsAndOuts_Kyle)   
 
