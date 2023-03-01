@@ -2,7 +2,7 @@ _This is a nudge to get you seeing work related to physical computing and emergi
   
 Event reviews are extra credit. Reviews will be accepted until the end of the semester on 5/22. Choose any exhibition or event from the [Things to See](https://github.com/entertainmenttechnology/MTEC-Things-To-See) list or DM me with another suggestion to add to the list. If you are unsure if the event qualifies, DM me.  
   
-Any reviews submitted (up to 4) will receive **extra credit**. 
+Complete reviews submitted (up to 5) will receive **extra credit**. 
   
 ## Requirements:    
 * Keep the length between 200-500 words.     
