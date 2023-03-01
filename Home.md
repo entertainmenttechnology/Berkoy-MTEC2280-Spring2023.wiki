@@ -8,11 +8,13 @@ Here is our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC228
   
 Details on [Arduino kit requirements](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Arduino-Requirements).  
     
-And some [extra resources](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Resources).    
+And some [extra resources](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Resources).     
+  
+Find [extra credit info for reviews here](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Event-Reviews-for-Things-to-See).   
   
 The browser version of [our Slack channel is here](https://mtec2280-spring2023.slack.com) (though installing the app is recommended).     
   
-For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).  
+For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).    
   
 _Find details on Slack for accessing our Zoom meetings._     
   
