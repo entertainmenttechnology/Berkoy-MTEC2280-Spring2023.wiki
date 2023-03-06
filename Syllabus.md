@@ -175,14 +175,12 @@ TECHNIQUE
 TOPIC  
 * Moving Media 
 * Timers and Clocks
-* Program States  
 * Discuss Midterm Project 
   
 TECHNIQUE   
 * Loading images and fonts   
 * Working with motion: speed, direction, translation, easing 
 * System clock, millis(), one-time + repeating timed events
-* Working with state changes  
 
 **WEEK 7: M 3/6 (ZOOM) + W 3/8 (ZOOM)**   
 TOPIC    
@@ -196,17 +194,19 @@ TECHNIQUE
 * Working with arrays    
 
 **WEEK 8: M 3/13 (ZOOM) + W 3/15 (ZOOM)**   
-TOPIC     
-* Special Topics Related to Midterm (By Request)   
-* Midterm Process Approaches     
+TOPIC       
+* Program States    
+* Special Topics Related to Midterm (By Request)     
+* Midterm Process Approaches       
  
-TECHNIQUE 
-* Review and special topics   
-* Berkoy's "Baking the Cake" process 
-      
+TECHNIQUE   
+* Working with state changes    
+* Review and special topics     
+* Berkoy's "Baking the Cake" process   
+        
 **WEEK 9: M 3/20 (ZOOM)+ W 3/22 (ZOOM)**   
 TOPIC   
-* Midterm Project Critiques   
+* Review and special topics 
 * Object Oriented Programming  
 
 TECHNIQUE 
@@ -217,32 +217,34 @@ TECHNIQUE
   
 **WEEK 10: M 3/27 (IN PERSON) + W 3/29 (IN PERSON)**     
 TOPIC
+* Midterm Project Critiques  
 * Physical Computing: Connecting Physical and Digital
-* Back to Basics with Arduino   
-* Let There Be Light: Addressable LED Patterns and Switches 
+* Back to Basics with Arduino 
    
 TECHNIQUE
-* LED control and timing  
-* Reading and controlling with switches 
-* Review electronics basics and terminology
+* Review electronics basics and terminology 
    
 **WEEK 11: M 4/3 (IN PERSON)+ NO CLASS W 4/5**   
-TOPIC 
-* Sensitive Pixels: Triggering Audiovisuals in Processing with Sensors     
-* Discuss Final Projects 
+TOPIC   
+* Let There Be Light: Addressable LED Patterns and Switches 
              
-TECHNIQUE   
-* Serial communication from Arduino to Processing   
+TECHNIQUE  
+* LED control and timing  
+* Reading and controlling with switches 
+  
   
 **(NO CLASS M 4/10 + M 4/12 SPRING RECESS)**
     
 **WEEK 12: M 4/17 (IN PERSON)+ W 4/19 (IN PERSON)**      
 TOPIC           
+ * Sensitive Pixels: Triggering Audiovisuals in Processing with Sensors     
+ * Discuss Final Projects 
  * Sensitive Objects: Sensor Lab 
       
-TECHNIQUE   
-* Sensor research + rapid prototyping 
-* Review - reading serial data         
+TECHNIQUE 
+* Serial communication from Arduino to Processing   
+* Review - reading serial data   
+* Sensor research + rapid prototyping       
 
 **WEEK 13: M 4/24 (IN PERSON) + W 4/26 (IN PERSON)**    
 TOPIC     
