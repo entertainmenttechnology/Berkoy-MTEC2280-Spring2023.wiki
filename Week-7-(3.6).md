@@ -18,7 +18,7 @@ Section 13-2: Modulus (Pages 234-235)
 
 ### **Short Study #5: Arrays**
 Building upon your chosen theme, create a responsive sketch in Processing including:    
-* At least two original user-defined functions (defined outside of void draw()).    
+* At least two original user-defined functions.    
 * At least one array.  
 * At least one conditional statement.   
 * The rest is up to you.    
