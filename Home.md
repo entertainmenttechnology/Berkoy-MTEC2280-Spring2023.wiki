@@ -36,7 +36,7 @@ _Find details on Slack for accessing our Zoom meetings._
 [Kevin](https://github.com/Kevinromo16/InsAndOuts_KevinR)   
 [Ricky](https://github.com/RickyEHernandez716/InsAndOuts_RicardoH)   
 
-[Angel](https://github.com/angelpadilla984/AngelPadillaInsAndOuts)     
+[Angel](https://github.com/angelpadilla984/InsAndOuts-AngelPadilla)     
 [Nicholas](https://github.com/nicholasramdin/JudgementOfTheGods)   
 [Justice](https://github.com/JUSTICE856/InsAndOuts_JusticeNdukwu)     
 [Kyle](https://github.com/DrAgoN009911/InsAndOuts_Kyle)   
