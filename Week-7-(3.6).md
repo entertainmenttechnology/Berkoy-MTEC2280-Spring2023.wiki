@@ -29,5 +29,4 @@ Building upon your chosen theme, create a responsive sketch in Processing includ
 **Push to your GitHub Repo before the beginning of class on Monday, 3/13 as SS5_[Title] (making sure that the names of the folder and .pde file match exactly.**
  
 ## What We Looked at    
-_coming soon_
- 
+[Voice Tunnel (architectural scale)](https://www.lozano-hemmer.com/voice_tunnel.php) and [Voice Array(sculptural scale)](https://www.lozano-hemmer.com/voice_array.php) by [Rafael Lozano Hemmer](https://www.lozano-hemmer.com). 
