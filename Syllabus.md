@@ -224,7 +224,7 @@ TOPIC
 TECHNIQUE
 * Review electronics basics and terminology 
    
-**WEEK 11: M 4/3 (IN PERSON)+ NO CLASS W 4/5**   
+**WEEK 11: M 4/3 (ZOOM)+ NO CLASS W 4/5**   
 TOPIC   
 * Let There Be Light: Addressable LED Patterns and Switches 
              
