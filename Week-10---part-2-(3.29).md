@@ -3,7 +3,7 @@
 ### **Short Study #6: Lighting Up: Switching Addressable LEDs**    
 Using your Arduino, create a circuit with a pushbutton and anywhere from 6 to 8 LEDs. 
 
-Create a distinct lighting pattern, triggered by the pushbutton. When the pushbutton is not pressed, the LEDs should remain in an off state. When the pushbutton is pressed, we should see the LEDs lighting up in a looping, animated pattern of your own design. In other words, we should see variation in the LED control, changing over time, and not simply an on/off state when the button is pressed.  Consider timing using delay(), and the ordering of function calls to the Arduino pins, to vary how the LEDs are driven with voltage over time. 
+Create a distinct lighting pattern, triggered by the pushbutton. When the pushbutton is not pressed, the LEDs should remain in an off state. When the pushbutton is pressed, we should see the LEDs lighting up in a looping, animated pattern of your own design. In other words, we should see variation in the LED control, changing over time, and not simply an on/off state when the button is pressed.  Consider timing using delay() or millis(), and the ordering of function calls to the Arduino pins, to vary how the LEDs are driven with voltage over time. Your code must include both digitalWrite() and analogWrite() for LED control.     
 
 What is the concept for your lighting pattern?    
   
