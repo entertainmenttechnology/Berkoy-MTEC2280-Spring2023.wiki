@@ -1,8 +1,8 @@
-## Due Wednesday, April 19   
+## Due Monday, April 24   
 
 ### **Short Study #7: Sensitive Pixels: triggering audiovisuals in Processing with sensors**     
  
-* Note that this short study is more of a **technical exercise, to be completed with a partner**, largely during class time. (Part 2 of this week's assignment will be assigned on Wednesday, due the following Monday.)  
+* Note that this short study is more of a **technical exercise, to be completed with a partner**, largely during class time. 
 * **Move through the demos** below as needed, to prepare for working on this short study.   
 * **Choose a prior Processing short study sketch** that you or your partner have already completed.   
 * Modify the sketch so that it receives **input from an anolog sensor** (and check that the value is coming through correctly on your Processing console).   
