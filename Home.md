@@ -30,7 +30,7 @@ _Find details on Slack for accessing our Zoom meetings._
 [Extra Credit OOP](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Extra-Credit-OOP-(3.22))    
 [Week 10 (3.27)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-10-(3.27))   
 [Week 10 - part 2 (3.29)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-10---part-2-(3.29))    
-[Week 12 - part 1 (4.17)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-12-(4.17)---part-1) 
+[Week 12 - part 1 (4.17)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-12-(4.17)---part-1)   
 [Week 12 - part 2 (4.19)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2023/wiki/Week-12-(4.17)---part-2)
  
 
