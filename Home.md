@@ -48,7 +48,7 @@ _Find details on Slack for accessing our Zoom meetings._
 [Sam](https://github.com/SCMcoding/MTEC-2280-Spring-Term-Assignments)     
 [Bryan](https://github.com/bestevezz/InsAndOuts_BryanSPR23)   
 [Hugo](https://github.com/HSanchez1018/InsAndOuts_Hugo)   
-Pete    
+[Pete](https://github.com/PeterCarnival/-InsAndOuts_Peter)    
 
 [Thomas](https://github.com/soulstee/InAndOuts_Thomas)   
 [Arturo](https://github.com/Arturo101/InsAndOuts_Arturo)   
