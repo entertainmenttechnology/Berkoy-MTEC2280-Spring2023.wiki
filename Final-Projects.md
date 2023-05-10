@@ -75,7 +75,9 @@ _AKA Getting Creative in Your Home Lab_
 
 
 **Soldering Demos and Guides:**     
-_For soldering outside of class, check open hours for the V-102 lab_ 
+_For soldering outside of class, check open hours for the V-102 lab_   
+* ["How to splice wires" section of "Working with Wire" guide](https://learn.sparkfun.com/tutorials/working-with-wire/)    
+* [How to Splice Wire to NASA Standards](https://makezine.com/article/technology/computers-mobile/how-to-splice-wire-to-nasa-standards/) 
 * [Soldering Stranded Wires Together](http://www.instructables.com/id/Soldering-wires-together/)    
 * [Soldering Headers, Components, etc](https://youtu.be/QKbJxytERvg)      
 * [Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/)    
