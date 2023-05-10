@@ -40,7 +40,8 @@ _**Send proposals before class on 5/1 via Slack, as a PDF labeled as YourName_Fi
   * at least 3 photos documenting the completed project 
 * Final code submitted to GitHub as "FinalProject_title" 
 * A short video sent via Slack documenting the project in action. (This does not need to be a fancy or high production video, but it should be of a quality that you can use within 
- a portfolio.)  
+ a portfolio.)    
+* Project set up for live exhibition and playtesting at the beginning of our class on 5/22.  
 
 ## Code Notes:  
 * In-progress code should be consistently pushed to your GitHub repo.
